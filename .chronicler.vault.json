@@ -1,0 +1,35 @@
+{
+  "vaultSettings": {
+    "activeTheme": "slate-and-gold",
+    "atmosphere": {
+      "icons": "core",
+      "buttons": "core",
+      "textures": "core",
+      "typography": "core",
+      "cursors": "core",
+      "borders": "core",
+      "frames": "core",
+      "uiElements": "core",
+      "soundscape": "core",
+      "clickEffects": "core",
+      "textureOpacity": 0.3
+    },
+    "headingFont": "\"Cinzel\", serif",
+    "bodyFont": "\"Spectral\", serif",
+    "editorFont": "\"IBM Plex Mono\", monospace",
+    "fontSize": 90,
+    "sidebarWidth": 300,
+    "isSidebarVisible": true,
+    "isTocVisible": false,
+    "areInfoboxTagsVisible": true,
+    "areFooterTagsVisible": true,
+    "areLinkPreviewsEnabled": true,
+    "areMapPreviewsEnabled": true,
+    "showImages": true,
+    "showExternalFiles": false,
+    "imageImportLocation": "folder",
+    "imageImportDir": "images",
+    "promptForImageName": false,
+    "welcomeBanner": "default"
+  }
+}
