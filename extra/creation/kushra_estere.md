@@ -248,7 +248,7 @@ Flung hither and thither by its tremors,
 And perished within the glowing coals.  
 Dreadful to their eyes and hearts was this land,  
 So they named it Muk’apeshti.  
-No need for words—it is clear  
+No need for words, it is clear  
 They had no love for Muk’apeshti,  
 For swift of foot they departed  
 And set out once more in hope  
@@ -279,7 +279,7 @@ Neither too hot nor too cold,
 Neither too high nor too low.  
 So they named it Ec’ebeshti,  
 And built their homes this time to last.  
-We called this soul—what they called it, none can say.  
-I called this peace—what others say, none can say.  
+We called this soul, what they called it, none can say.  
+I called this peace, what others say, none can say.  
 This is the essence of mankind, and melody is the core;  
 This tale is a word passed down from my forebears to me.  
