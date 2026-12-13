@@ -14,3 +14,5 @@ The Moon is quite different from the other gods.  Maybe it is really different i
 calm, and cold at times. The Sun demands activity, the Moon demands calmness.  The Sun demands debauchery, the Moon demands self-control. This will be the key distinctions and breaking point in the faith of the Stargazer.
 
 See [[footnotes#Tarot]] for the Tarot symbolism of the Moon and the Sun.
+
+Also see the [[Notes on Creation]] for religious scriptures and creation myths.
