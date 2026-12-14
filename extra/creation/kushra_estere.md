@@ -197,7 +197,7 @@ For Menepan’s tail lashed wildly as it swam,
 Never still like its back or head;  
 Fire flowed as it came to be,  
 Grew hot, turned to ember, boiled within,  
-Then scorched itself and boiled anew—  
+Then scorched itself and boiled anew,  
 Neither the sea’s cool could quench this flame  
 Nor sweet melodies soothe its rage.  
 Thus it went on, and thus it spun.  

@@ -10,7 +10,7 @@ Welcome to the main page of Stargazer Universe. This page acts like an index pag
 2. [[Notes on Beliefs]]
 3. [[Notes on Creation]]
 
-# Geography and Geomorphology
+# Geography
 1. [[Notes on Geography]]
 
 # Politics and Economy
@@ -22,3 +22,8 @@ Welcome to the main page of Stargazer Universe. This page acts like an index pag
 1. [[Notes on Science]]
 2. [[Notes on Philosophy]]
 3. [[Notes on Magic]]
+
+# Other Links
+
+1. [[places_(all)|List of Places]]
+2. [[characters_(all)|List of Characters]]
