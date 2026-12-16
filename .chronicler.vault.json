@@ -20,7 +20,7 @@
     "fontSize": 90,
     "sidebarWidth": 300,
     "isSidebarVisible": true,
-    "isTocVisible": false,
+    "isTocVisible": true,
     "areInfoboxTagsVisible": true,
     "areFooterTagsVisible": true,
     "areLinkPreviewsEnabled": true,
